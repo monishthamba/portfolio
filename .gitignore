@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.pnpm-store/
+.DS_Store
+*.local
+.vite/
+
+# Original camera/source exports in the project root. Web-ready copies live in public/media/.
+/*.mp4
+/*.mov
+/*.MOV
